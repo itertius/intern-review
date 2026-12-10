@@ -15,3 +15,7 @@ npm run dev
 ```
 
 Unofficial. Each review is the personal opinion of the student who wrote it.
+
+## License
+
+Code: [MIT](LICENSE). The review data in `data/` is not covered; it belongs to the students who wrote it.
